@@ -1,9 +1,9 @@
 let express = require('express');
 let router = express.Router();
-let oneData = require('../mock/one.json');
+let twoData = require('../mock/policy/two.json');
 
 router.get('/data', function(req, res) {
-  res.json(oneData);
+  res.json(twoData);
 })
 
 module.exports = router;

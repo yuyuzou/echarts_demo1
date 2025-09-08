@@ -11,14 +11,14 @@ app.use(function (req, res, next) {
   next();
 });
 
-let chartOne = require('./router/one');
-let chartTwo = require('./router/two');
-let chartThree = require('./router/three');
-let chartFour = require('./router/four');
+let homeOne = require('./router/home/one');
+let homeTwo = require('./router/home/two');
+let homeThree = require('./router/home/three');
+let homeFour = require('./router/home/four');
 
-app.use('/one', chartOne);
-app.use('/two', chartTwo);
-app.use('/three', chartThree);
-app.use('/four', chartFour);
+app.use('/home/one', homeOne);
+app.use('/home/two', homeTwo);
+app.use('/home/three', homeThree);
+app.use('/home/four', homeFour);
 
 app.listen(8888)
