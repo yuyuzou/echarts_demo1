@@ -1,8 +1,9 @@
+
 let express = require('express');
 let router = express.Router();
-let oneData = require('../mock/compare/one.json');
+let oneData = require('../../mock/compare/one.json');
 
-router.get('/data', function(req, res) {
+router.get('/data', function(req, res) {  
   res.json(oneData);
 })
 
